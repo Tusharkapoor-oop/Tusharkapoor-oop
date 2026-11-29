@@ -67,15 +67,15 @@ principle  = [
 ```
   REPOSITORY                           LANGUAGE       TYPE            ⭐  UPDATED
   ─────────────────────────────────────────────────────────────────────────────────────
-  NLP-Project                          Python         Engineering     0★  yesterday
-  Logistics-Project-Databricks         Python         Engineering     0★  5d ago
+  OS_ONE_NEW_OS                        C              Systems         0★  today
+  NLP-Project                          Python         Engineering     0★  2d ago
+  Logistics-Project-Databricks         Python         Engineering     0★  6d ago
   Third-Eye-LLM                        Python         Engineering     0★  1w ago
-  OS_ONE_NEW_OS                        C              Systems         0★  2w ago
   remote-mcp-server-authless           TypeScript     Engineering     0★  2w ago
   weblens-edge                         Python         Engineering     0★  2w ago
   Kapoor-portfolio                     JavaScript     Frontend        1★  2w ago
                                        └─ Personal portfolio website - React, Vite and Tailwind with G..
-  Nividia-X-Nebius-                    Python         Engineering     0★  4w ago
+  Nividia-X-Nebius-                    Python         Engineering     0★  1mo ago
   OS_LAB_Linux_Ubantu                  Python         Backend         3★  1mo ago
                                        └─ Operating Systems lab in Python - system calls, CPU scheduli..
   Tusharkapoor-oop.github.io           JavaScript     Engineering     1★  1mo ago
@@ -88,13 +88,13 @@ principle  = [
 <summary><sub>View repository links</sub></summary>
 <br/>
 
+**[OS_ONE_NEW_OS](https://github.com/Tusharkapoor-oop/OS_ONE_NEW_OS)** &nbsp;·&nbsp; `Systems` &nbsp;·&nbsp; ⭐ 0
+
 **[NLP-Project](https://github.com/Tusharkapoor-oop/NLP-Project)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
 **[Logistics-Project-Databricks](https://github.com/Tusharkapoor-oop/Logistics-Project-Databricks)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
 **[Third-Eye-LLM](https://github.com/Tusharkapoor-oop/Third-Eye-LLM)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
-
-**[OS_ONE_NEW_OS](https://github.com/Tusharkapoor-oop/OS_ONE_NEW_OS)** &nbsp;·&nbsp; `Systems` &nbsp;·&nbsp; ⭐ 0
 
 **[remote-mcp-server-authless](https://github.com/Tusharkapoor-oop/remote-mcp-server-authless)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
@@ -116,7 +116,7 @@ principle  = [
 
 </details>
 
-<sub><sup>↻ auto-updated · 2026-11-28 06:54 UTC</sup></sub>
+<sub><sup>↻ auto-updated · 2026-11-29 06:18 UTC</sup></sub>
 <!-- REPOS:END -->
 
 <br/>
