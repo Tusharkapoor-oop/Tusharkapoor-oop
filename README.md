@@ -67,9 +67,9 @@ principle  = [
 ```
   REPOSITORY                           LANGUAGE       TYPE            ⭐  UPDATED
   ─────────────────────────────────────────────────────────────────────────────────────
-  OS_ONE_NEW_OS                        C              Systems         0★  today
-  NLP-Project                          Python         Engineering     0★  2d ago
-  Logistics-Project-Databricks         Python         Engineering     0★  6d ago
+  OS_ONE_NEW_OS                        C              Systems         0★  yesterday
+  NLP-Project                          Python         Engineering     0★  3d ago
+  Logistics-Project-Databricks         Python         Engineering     0★  1w ago
   Third-Eye-LLM                        Python         Engineering     0★  1w ago
   remote-mcp-server-authless           TypeScript     Engineering     0★  2w ago
   weblens-edge                         Python         Engineering     0★  2w ago
@@ -80,7 +80,7 @@ principle  = [
                                        └─ Operating Systems lab in Python - system calls, CPU scheduli..
   Tusharkapoor-oop.github.io           JavaScript     Engineering     1★  1mo ago
                                        └─ COGNITUM - a 4D neural manifold portfolio (Three.js + GLSL, ..
-  Advance_hand_gesture                 JavaScript     Vision          3★  1mo ago
+  Advance_hand_gesture                 JavaScript     Vision          3★  2mo ago
                                        └─ Real-time hand-gesture recognition - MediaPipe landmarks, Te..
 ```
 
@@ -116,7 +116,7 @@ principle  = [
 
 </details>
 
-<sub><sup>↻ auto-updated · 2026-11-29 06:18 UTC</sup></sub>
+<sub><sup>↻ auto-updated · 2026-11-30 06:57 UTC</sup></sub>
 <!-- REPOS:END -->
 
 <br/>
