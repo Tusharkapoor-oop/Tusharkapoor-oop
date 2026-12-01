@@ -67,14 +67,14 @@ principle  = [
 ```
   REPOSITORY                           LANGUAGE       TYPE            ⭐  UPDATED
   ─────────────────────────────────────────────────────────────────────────────────────
-  OS_ONE_NEW_OS                        C              Systems         0★  yesterday
-  NLP-Project                          Python         Engineering     0★  3d ago
-  Logistics-Project-Databricks         Python         Engineering     0★  1w ago
-  Third-Eye-LLM                        Python         Engineering     0★  1w ago
-  remote-mcp-server-authless           TypeScript     Engineering     0★  2w ago
-  weblens-edge                         Python         Engineering     0★  2w ago
-  Kapoor-portfolio                     JavaScript     Frontend        1★  2w ago
+  OS_ONE_NEW_OS                        C              Systems         0★  today
+  Kapoor-portfolio                     JavaScript     Frontend        1★  today
                                        └─ Personal portfolio website - React, Vite and Tailwind with G..
+  NLP-Project                          Python         Engineering     0★  5d ago
+  Logistics-Project-Databricks         Python         Engineering     0★  1w ago
+  Third-Eye-LLM                        Python         Engineering     0★  2w ago
+  remote-mcp-server-authless           TypeScript     Engineering     0★  3w ago
+  weblens-edge                         Python         Engineering     0★  3w ago
   Nividia-X-Nebius-                    Python         Engineering     0★  1mo ago
   OS_LAB_Linux_Ubantu                  Python         Backend         3★  1mo ago
                                        └─ Operating Systems lab in Python - system calls, CPU scheduli..
@@ -90,6 +90,9 @@ principle  = [
 
 **[OS_ONE_NEW_OS](https://github.com/Tusharkapoor-oop/OS_ONE_NEW_OS)** &nbsp;·&nbsp; `Systems` &nbsp;·&nbsp; ⭐ 0
 
+**[Kapoor-portfolio](https://github.com/Tusharkapoor-oop/Kapoor-portfolio)** &nbsp;·&nbsp; `Frontend` &nbsp;·&nbsp; ⭐ 1
+<br/><sub>Personal portfolio website - React, Vite and Tailwind with GitHub Actions CI/CD</sub>
+
 **[NLP-Project](https://github.com/Tusharkapoor-oop/NLP-Project)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
 **[Logistics-Project-Databricks](https://github.com/Tusharkapoor-oop/Logistics-Project-Databricks)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
@@ -99,9 +102,6 @@ principle  = [
 **[remote-mcp-server-authless](https://github.com/Tusharkapoor-oop/remote-mcp-server-authless)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
 **[weblens-edge](https://github.com/Tusharkapoor-oop/weblens-edge)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
-
-**[Kapoor-portfolio](https://github.com/Tusharkapoor-oop/Kapoor-portfolio)** &nbsp;·&nbsp; `Frontend` &nbsp;·&nbsp; ⭐ 1
-<br/><sub>Personal portfolio website - React, Vite and Tailwind with GitHub Actions CI/CD</sub>
 
 **[Nividia-X-Nebius-](https://github.com/Tusharkapoor-oop/Nividia-X-Nebius-)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
@@ -116,7 +116,7 @@ principle  = [
 
 </details>
 
-<sub><sup>↻ auto-updated · 2026-11-30 06:57 UTC</sup></sub>
+<sub><sup>↻ auto-updated · 2026-12-01 14:58 UTC</sup></sub>
 <!-- REPOS:END -->
 
 <br/>
