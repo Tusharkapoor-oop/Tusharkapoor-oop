@@ -67,10 +67,10 @@ principle  = [
 ```
   REPOSITORY                           LANGUAGE       TYPE            ⭐  UPDATED
   ─────────────────────────────────────────────────────────────────────────────────────
-  OS_ONE_NEW_OS                        C              Systems         0★  today
-  Kapoor-portfolio                     JavaScript     Frontend        1★  today
+  OS_ONE_NEW_OS                        C              Systems         0★  yesterday
+  Kapoor-portfolio                     JavaScript     Frontend        1★  2d ago
                                        └─ Personal portfolio website - React, Vite and Tailwind with G..
-  NLP-Project                          Python         Engineering     0★  5d ago
+  NLP-Project                          Python         Engineering     0★  6d ago
   Logistics-Project-Databricks         Python         Engineering     0★  1w ago
   Third-Eye-LLM                        Python         Engineering     0★  2w ago
   remote-mcp-server-authless           TypeScript     Engineering     0★  3w ago
@@ -78,7 +78,7 @@ principle  = [
   Nividia-X-Nebius-                    Python         Engineering     0★  1mo ago
   OS_LAB_Linux_Ubantu                  Python         Backend         3★  1mo ago
                                        └─ Operating Systems lab in Python - system calls, CPU scheduli..
-  Tusharkapoor-oop.github.io           JavaScript     Engineering     1★  1mo ago
+  Tusharkapoor-oop.github.io           JavaScript     Engineering     1★  2mo ago
                                        └─ COGNITUM - a 4D neural manifold portfolio (Three.js + GLSL, ..
   Advance_hand_gesture                 JavaScript     Vision          3★  2mo ago
                                        └─ Real-time hand-gesture recognition - MediaPipe landmarks, Te..
@@ -116,7 +116,7 @@ principle  = [
 
 </details>
 
-<sub><sup>↻ auto-updated · 2026-12-01 14:58 UTC</sup></sub>
+<sub><sup>↻ auto-updated · 2026-12-02 20:41 UTC</sup></sub>
 <!-- REPOS:END -->
 
 <br/>
