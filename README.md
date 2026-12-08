@@ -67,14 +67,14 @@ principle  = [
 ```
   REPOSITORY                           LANGUAGE       TYPE            ⭐  UPDATED
   ─────────────────────────────────────────────────────────────────────────────────────
-  OS_ONE_NEW_OS                        C              Systems         0★  5d ago
-  Kapoor-portfolio                     JavaScript     Frontend        1★  6d ago
+  OS_ONE_NEW_OS                        C              Systems         0★  1w ago
+  Kapoor-portfolio                     JavaScript     Frontend        1★  1w ago
                                        └─ Personal portfolio website - React, Vite and Tailwind with G..
   NLP-Project                          Python         Engineering     0★  1w ago
   Logistics-Project-Databricks         Python         Engineering     0★  2w ago
-  Third-Eye-LLM                        Python         Engineering     0★  2w ago
-  remote-mcp-server-authless           TypeScript     Engineering     0★  3w ago
-  weblens-edge                         Python         Engineering     0★  3w ago
+  Third-Eye-LLM                        Python         Engineering     0★  3w ago
+  remote-mcp-server-authless           TypeScript     Engineering     0★  4w ago
+  weblens-edge                         Python         Engineering     0★  4w ago
   Nividia-X-Nebius-                    Python         Engineering     0★  1mo ago
   OS_LAB_Linux_Ubantu                  Python         Backend         3★  1mo ago
                                        └─ Operating Systems lab in Python - system calls, CPU scheduli..
@@ -116,7 +116,7 @@ principle  = [
 
 </details>
 
-<sub><sup>↻ auto-updated · 2026-12-07 06:57 UTC</sup></sub>
+<sub><sup>↻ auto-updated · 2026-12-08 10:16 UTC</sup></sub>
 <!-- REPOS:END -->
 
 <br/>
