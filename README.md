@@ -73,8 +73,8 @@ principle  = [
   NLP-Project                          Python         Engineering     0★  1w ago
   Logistics-Project-Databricks         Python         Engineering     0★  2w ago
   Third-Eye-LLM                        Python         Engineering     0★  3w ago
-  remote-mcp-server-authless           TypeScript     Engineering     0★  4w ago
-  weblens-edge                         Python         Engineering     0★  4w ago
+  remote-mcp-server-authless           TypeScript     Engineering     0★  1mo ago
+  weblens-edge                         Python         Engineering     0★  1mo ago
   Nividia-X-Nebius-                    Python         Engineering     0★  1mo ago
   OS_LAB_Linux_Ubantu                  Python         Backend         3★  1mo ago
                                        └─ Operating Systems lab in Python - system calls, CPU scheduli..
@@ -116,7 +116,7 @@ principle  = [
 
 </details>
 
-<sub><sup>↻ auto-updated · 2026-12-09 10:18 UTC</sup></sub>
+<sub><sup>↻ auto-updated · 2026-12-10 13:38 UTC</sup></sub>
 <!-- REPOS:END -->
 
 <br/>
