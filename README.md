@@ -67,6 +67,7 @@ principle  = [
 ```
   REPOSITORY                           LANGUAGE       TYPE            ⭐  UPDATED
   ─────────────────────────────────────────────────────────────────────────────────────
+  AI-interview-room                    JavaScript     Engineering     0★  today
   OS_ONE_NEW_OS                        C              Systems         0★  1w ago
   Kapoor-portfolio                     JavaScript     Frontend        1★  1w ago
                                        └─ Personal portfolio website - React, Vite and Tailwind with G..
@@ -80,13 +81,13 @@ principle  = [
                                        └─ Operating Systems lab in Python - system calls, CPU scheduli..
   Tusharkapoor-oop.github.io           JavaScript     Engineering     1★  2mo ago
                                        └─ COGNITUM - a 4D neural manifold portfolio (Three.js + GLSL, ..
-  Advance_hand_gesture                 JavaScript     Vision          3★  2mo ago
-                                       └─ Real-time hand-gesture recognition - MediaPipe landmarks, Te..
 ```
 
 <details>
 <summary><sub>View repository links</sub></summary>
 <br/>
+
+**[AI-interview-room](https://github.com/Tusharkapoor-oop/AI-interview-room)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
 **[OS_ONE_NEW_OS](https://github.com/Tusharkapoor-oop/OS_ONE_NEW_OS)** &nbsp;·&nbsp; `Systems` &nbsp;·&nbsp; ⭐ 0
 
@@ -111,12 +112,9 @@ principle  = [
 **[Tusharkapoor-oop.github.io](https://github.com/Tusharkapoor-oop/Tusharkapoor-oop.github.io)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 1
 <br/><sub>COGNITUM - a 4D neural manifold portfolio (Three.js + GLSL, zero frameworks)</sub>
 
-**[Advance_hand_gesture](https://github.com/Tusharkapoor-oop/Advance_hand_gesture)** &nbsp;·&nbsp; `Vision` &nbsp;·&nbsp; ⭐ 3
-<br/><sub>Real-time hand-gesture recognition - MediaPipe landmarks, TensorFlow classifier, browser demo</sub>
-
 </details>
 
-<sub><sup>↻ auto-updated · 2026-12-11 14:09 UTC</sup></sub>
+<sub><sup>↻ auto-updated · 2026-12-12 14:03 UTC</sup></sub>
 <!-- REPOS:END -->
 
 <br/>
