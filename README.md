@@ -67,10 +67,10 @@ principle  = [
 ```
   REPOSITORY                           LANGUAGE       TYPE            ⭐  UPDATED
   ─────────────────────────────────────────────────────────────────────────────────────
-  AI-interview-room                    JavaScript     Engineering     0★  2d ago
-  OS_ONE_NEW_OS                        C              Systems         0★  1w ago
-  Kapoor-portfolio                     JavaScript     Frontend        1★  1w ago
+  Kapoor-portfolio                     JavaScript     Frontend        1★  yesterday
                                        └─ Personal portfolio website - React, Vite and Tailwind with G..
+  AI-interview-room                    JavaScript     Engineering     0★  3d ago
+  OS_ONE_NEW_OS                        C              Systems         0★  2w ago
   NLP-Project                          Python         Engineering     0★  2w ago
   Logistics-Project-Databricks         Python         Engineering     0★  3w ago
   Third-Eye-LLM                        Python         Engineering     0★  4w ago
@@ -87,12 +87,12 @@ principle  = [
 <summary><sub>View repository links</sub></summary>
 <br/>
 
+**[Kapoor-portfolio](https://github.com/Tusharkapoor-oop/Kapoor-portfolio)** &nbsp;·&nbsp; `Frontend` &nbsp;·&nbsp; ⭐ 1
+<br/><sub>Personal portfolio website - React, Vite and Tailwind with GitHub Actions CI/CD</sub>
+
 **[AI-interview-room](https://github.com/Tusharkapoor-oop/AI-interview-room)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
 **[OS_ONE_NEW_OS](https://github.com/Tusharkapoor-oop/OS_ONE_NEW_OS)** &nbsp;·&nbsp; `Systems` &nbsp;·&nbsp; ⭐ 0
-
-**[Kapoor-portfolio](https://github.com/Tusharkapoor-oop/Kapoor-portfolio)** &nbsp;·&nbsp; `Frontend` &nbsp;·&nbsp; ⭐ 1
-<br/><sub>Personal portfolio website - React, Vite and Tailwind with GitHub Actions CI/CD</sub>
 
 **[NLP-Project](https://github.com/Tusharkapoor-oop/NLP-Project)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
@@ -114,7 +114,7 @@ principle  = [
 
 </details>
 
-<sub><sup>↻ auto-updated · 2026-12-14 13:04 UTC</sup></sub>
+<sub><sup>↻ auto-updated · 2026-12-15 18:53 UTC</sup></sub>
 <!-- REPOS:END -->
 
 <br/>
