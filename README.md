@@ -67,13 +67,13 @@ principle  = [
 ```
   REPOSITORY                           LANGUAGE       TYPE            ⭐  UPDATED
   ─────────────────────────────────────────────────────────────────────────────────────
-  Kapoor-portfolio                     JavaScript     Frontend        1★  yesterday
+  Third-Eye-LLM                        Python         Engineering     0★  today
+  Kapoor-portfolio                     JavaScript     Frontend        1★  2d ago
                                        └─ Personal portfolio website - React, Vite and Tailwind with G..
   AI-interview-room                    JavaScript     Engineering     0★  4d ago
   OS_ONE_NEW_OS                        C              Systems         0★  2w ago
   NLP-Project                          Python         Engineering     0★  2w ago
   Logistics-Project-Databricks         Python         Engineering     0★  3w ago
-  Third-Eye-LLM                        Python         Engineering     0★  1mo ago
   remote-mcp-server-authless           TypeScript     Engineering     0★  1mo ago
   weblens-edge                         Python         Engineering     0★  1mo ago
   Nividia-X-Nebius-                    Python         Engineering     0★  1mo ago
@@ -87,6 +87,8 @@ principle  = [
 <summary><sub>View repository links</sub></summary>
 <br/>
 
+**[Third-Eye-LLM](https://github.com/Tusharkapoor-oop/Third-Eye-LLM)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
+
 **[Kapoor-portfolio](https://github.com/Tusharkapoor-oop/Kapoor-portfolio)** &nbsp;·&nbsp; `Frontend` &nbsp;·&nbsp; ⭐ 1
 <br/><sub>Personal portfolio website - React, Vite and Tailwind with GitHub Actions CI/CD</sub>
 
@@ -97,8 +99,6 @@ principle  = [
 **[NLP-Project](https://github.com/Tusharkapoor-oop/NLP-Project)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
 **[Logistics-Project-Databricks](https://github.com/Tusharkapoor-oop/Logistics-Project-Databricks)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
-
-**[Third-Eye-LLM](https://github.com/Tusharkapoor-oop/Third-Eye-LLM)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
 **[remote-mcp-server-authless](https://github.com/Tusharkapoor-oop/remote-mcp-server-authless)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
@@ -114,7 +114,7 @@ principle  = [
 
 </details>
 
-<sub><sup>↻ auto-updated · 2026-12-16 11:20 UTC</sup></sub>
+<sub><sup>↻ auto-updated · 2026-12-17 05:04 UTC</sup></sub>
 <!-- REPOS:END -->
 
 <br/>
