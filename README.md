@@ -67,8 +67,9 @@ principle  = [
 ```
   REPOSITORY                           LANGUAGE       TYPE            ⭐  UPDATED
   ─────────────────────────────────────────────────────────────────────────────────────
-  weblens-edge                         Python         Engineering     0★  today
-  Third-Eye-LLM                        Python         Engineering     0★  yesterday
+  AI-native-browser                    Python         Engineering     0★  today
+  weblens-edge                         Python         Engineering     0★  yesterday
+  Third-Eye-LLM                        Python         Engineering     0★  2d ago
   Kapoor-portfolio                     JavaScript     Frontend        1★  1w ago
                                        └─ Personal portfolio website - React, Vite and Tailwind with G..
   AI-interview-room                    JavaScript     Engineering     0★  1w ago
@@ -79,13 +80,13 @@ principle  = [
   Nividia-X-Nebius-                    Python         Engineering     0★  1mo ago
   OS_LAB_Linux_Ubantu                  Python         Backend         3★  2mo ago
                                        └─ Operating Systems lab in Python - system calls, CPU scheduli..
-  Tusharkapoor-oop.github.io           JavaScript     Engineering     1★  2mo ago
-                                       └─ COGNITUM - a 4D neural manifold portfolio (Three.js + GLSL, ..
 ```
 
 <details>
 <summary><sub>View repository links</sub></summary>
 <br/>
+
+**[AI-native-browser](https://github.com/Tusharkapoor-oop/AI-native-browser)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
 **[weblens-edge](https://github.com/Tusharkapoor-oop/weblens-edge)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
@@ -109,12 +110,9 @@ principle  = [
 **[OS_LAB_Linux_Ubantu](https://github.com/Tusharkapoor-oop/OS_LAB_Linux_Ubantu)** &nbsp;·&nbsp; `Backend` &nbsp;·&nbsp; ⭐ 3
 <br/><sub>Operating Systems lab in Python - system calls, CPU scheduling, synchronization, memory, file systems.</sub>
 
-**[Tusharkapoor-oop.github.io](https://github.com/Tusharkapoor-oop/Tusharkapoor-oop.github.io)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 1
-<br/><sub>COGNITUM - a 4D neural manifold portfolio (Three.js + GLSL, zero frameworks)</sub>
-
 </details>
 
-<sub><sup>↻ auto-updated · 2026-12-23 05:16 UTC</sup></sub>
+<sub><sup>↻ auto-updated · 2026-12-24 05:21 UTC</sup></sub>
 <!-- REPOS:END -->
 
 <br/>
