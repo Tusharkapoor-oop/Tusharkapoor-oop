@@ -67,17 +67,17 @@ principle  = [
 ```
   REPOSITORY                           LANGUAGE       TYPE            ⭐  UPDATED
   ─────────────────────────────────────────────────────────────────────────────────────
-  AI-native-browser                    Python         Engineering     0★  today
-  weblens-edge                         Python         Engineering     0★  5d ago
-  Third-Eye-LLM                        Python         Engineering     0★  6d ago
-  Kapoor-portfolio                     JavaScript     Frontend        1★  1w ago
+  Kapoor-portfolio                     JavaScript     Frontend        1★  today
                                        └─ Personal portfolio website - React, Vite and Tailwind with G..
+  AI-native-browser                    Python         Engineering     0★  today
+  weblens-edge                         Python         Engineering     0★  6d ago
+  Third-Eye-LLM                        Python         Engineering     0★  1w ago
   AI-interview-room                    JavaScript     Engineering     0★  2w ago
   OS_ONE_NEW_OS                        C              Systems         0★  3w ago
   NLP-Project                          Python         Engineering     0★  1mo ago
   Logistics-Project-Databricks         Python         Engineering     0★  1mo ago
   remote-mcp-server-authless           TypeScript     Engineering     0★  1mo ago
-  Nividia-X-Nebius-                    Python         Engineering     0★  1mo ago
+  Nividia-X-Nebius-                    Python         Engineering     0★  2mo ago
   OS_LAB_Linux_Ubantu                  Python         Backend         3★  2mo ago
                                        └─ Operating Systems lab in Python - system calls, CPU scheduli..
 ```
@@ -86,14 +86,14 @@ principle  = [
 <summary><sub>View repository links</sub></summary>
 <br/>
 
+**[Kapoor-portfolio](https://github.com/Tusharkapoor-oop/Kapoor-portfolio)** &nbsp;·&nbsp; `Frontend` &nbsp;·&nbsp; ⭐ 1
+<br/><sub>Personal portfolio website - React, Vite and Tailwind with GitHub Actions CI/CD</sub>
+
 **[AI-native-browser](https://github.com/Tusharkapoor-oop/AI-native-browser)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
 **[weblens-edge](https://github.com/Tusharkapoor-oop/weblens-edge)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
 **[Third-Eye-LLM](https://github.com/Tusharkapoor-oop/Third-Eye-LLM)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
-
-**[Kapoor-portfolio](https://github.com/Tusharkapoor-oop/Kapoor-portfolio)** &nbsp;·&nbsp; `Frontend` &nbsp;·&nbsp; ⭐ 1
-<br/><sub>Personal portfolio website - React, Vite and Tailwind with GitHub Actions CI/CD</sub>
 
 **[AI-interview-room](https://github.com/Tusharkapoor-oop/AI-interview-room)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
@@ -112,7 +112,7 @@ principle  = [
 
 </details>
 
-<sub><sup>↻ auto-updated · 2026-12-28 05:19 UTC</sup></sub>
+<sub><sup>↻ auto-updated · 2026-12-29 06:23 UTC</sup></sub>
 <!-- REPOS:END -->
 
 <br/>
