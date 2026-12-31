@@ -67,9 +67,10 @@ principle  = [
 ```
   REPOSITORY                           LANGUAGE       TYPE            ⭐  UPDATED
   ─────────────────────────────────────────────────────────────────────────────────────
-  Kapoor-portfolio                     JavaScript     Frontend        1★  yesterday
+  Arcane-coders                        Python         Engineering     0★  today
+  Kapoor-portfolio                     JavaScript     Frontend        1★  2d ago
                                        └─ Personal portfolio website - React, Vite and Tailwind with G..
-  AI-native-browser                    Python         Engineering     0★  yesterday
+  AI-native-browser                    Python         Engineering     0★  2d ago
   weblens-edge                         Python         Engineering     0★  1w ago
   Third-Eye-LLM                        Python         Engineering     0★  1w ago
   AI-interview-room                    JavaScript     Engineering     0★  2w ago
@@ -78,13 +79,13 @@ principle  = [
   Logistics-Project-Databricks         Python         Engineering     0★  1mo ago
   remote-mcp-server-authless           TypeScript     Engineering     0★  1mo ago
   Nividia-X-Nebius-                    Python         Engineering     0★  2mo ago
-  OS_LAB_Linux_Ubantu                  Python         Backend         3★  2mo ago
-                                       └─ Operating Systems lab in Python - system calls, CPU scheduli..
 ```
 
 <details>
 <summary><sub>View repository links</sub></summary>
 <br/>
+
+**[Arcane-coders](https://github.com/Tusharkapoor-oop/Arcane-coders)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
 **[Kapoor-portfolio](https://github.com/Tusharkapoor-oop/Kapoor-portfolio)** &nbsp;·&nbsp; `Frontend` &nbsp;·&nbsp; ⭐ 1
 <br/><sub>Personal portfolio website - React, Vite and Tailwind with GitHub Actions CI/CD</sub>
@@ -107,12 +108,9 @@ principle  = [
 
 **[Nividia-X-Nebius-](https://github.com/Tusharkapoor-oop/Nividia-X-Nebius-)** &nbsp;·&nbsp; `Engineering` &nbsp;·&nbsp; ⭐ 0
 
-**[OS_LAB_Linux_Ubantu](https://github.com/Tusharkapoor-oop/OS_LAB_Linux_Ubantu)** &nbsp;·&nbsp; `Backend` &nbsp;·&nbsp; ⭐ 3
-<br/><sub>Operating Systems lab in Python - system calls, CPU scheduling, synchronization, memory, file systems.</sub>
-
 </details>
 
-<sub><sup>↻ auto-updated · 2026-12-30 05:29 UTC</sup></sub>
+<sub><sup>↻ auto-updated · 2026-12-31 05:31 UTC</sup></sub>
 <!-- REPOS:END -->
 
 <br/>
